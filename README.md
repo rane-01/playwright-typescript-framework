@@ -14,7 +14,7 @@ An end-to-end test automation framework built with **Playwright and TypeScript**
 | API testing | Playwright `request` context |
 | Design pattern | Page Object Model + custom fixtures |
 | Reports | Playwright HTML report, JUnit XML, screenshots, videos and traces on failure |
-| CI | GitHub Actions (push, PR, nightly schedule, manual run) |
+| CI | GitHub Actions (push, PR, manual run) |
 
 ## What is tested
 
